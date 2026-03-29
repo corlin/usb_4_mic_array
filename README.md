@@ -27,8 +27,8 @@ On Linux and macOS, the USB 4 Mic Array will just work. On Windows, audio record
 The Microphone Array supports USB DFU. We have [a python script - dfu.py](https://github.com/respeaker/mic_array_dfu/blob/master/dfu.py) to do that.
 
 ```
-pip install pyusb
-python dfu.py --download new_firmware.bin       #  with sudo if usb permission error
+uv sync
+uv run python dfu.py --download new_firmware.bin       #  with sudo if usb permission error
 ```
 
 | firmware | channels | note |
@@ -53,17 +53,42 @@ python dfu.py --download new_firmware.bin       #  with sudo if usb permission e
 The USB 4 Mic Array has on-board 12 RGB LEDs and has a variety of light effects. Go to the [respeaker/pixel_ring](https://github.com/respeaker/pixel_ring) to learn how to use it. The LED control protocol is at [respeaker/pixel_ring wiki](https://github.com/respeaker/pixel_ring/wiki/ReSpeaker-USB-4-Mic-Array-LED-Control-Protocol).
 
 
+## Example Scripts & Optimizations
+We provide a set of scripts to test and interact with the ReSpeaker Mic Array. 
+
+**Recent Optimizations included in this repo:**
+- **Modern Package Management:** Migrated to use `uv` via `pyproject.toml` for fast, isolated dependency setups.
+- **Python 3.10+ Compatibility:** Resolved legacy array string errors (`tostring` replaced with `tobytes`) in the underlying `tuning.py` to support modern Python versions.
+- **Customized LED Control for macOS/Windows:** Included the pure Python `usb_pixel_ring_v2.py` driver to bypass compilation issues of the original `pixel_ring` on non-Linux systems.
+
+Ensure dependencies are installed via `uv sync` first.
+
+- `get_index.py`: Find your PyAudio device index.
+- `DOA.py`: Read the Direction of Arrival angle from the hardware.
+- `VAD.py`: Read the Voice Activity Detection status.
+- `record.py`: Record multi-channel audio using `pyaudio` (update `RESPEAKER_INDEX` based on `get_index.py` output. Change `RESPEAKER_CHANNELS` depending on your flashed firmware).
+- `tracking_led.py`: A fun interactive acoustic tracking spotlight! It combines VAD and DOA to point the LED ring toward the speaker when voice is detected, and enters a breathing "think" state when quiet. Uses a customized warm amber palette and comfortable brightness.
+
+Run them using `uv run`:
+```bash
+uv run python get_index.py
+uv run python DOA.py
+uv run python VAD.py
+uv run python record.py
+uv run python tracking_led.py
+```
+
 ## Tuning
 There are some parameters of built-in algorithms to configure. For example, we can turn off Automatic Gain Control (AGC):
 
 ```
-python tuning.py AGCONOFF 0i6_firmware.bin
+uv run python tuning.py AGCONOFF 0
 ```
 
 To get the full list parameters, run:
 
 ```
-python tuning.py -p
+uv run python tuning.py -p
 ```
 
 ## Realtime sound source localization and tracking

@@ -1,0 +1,14 @@
+[project]
+name = "respeaker-usb-4-mic-array"
+version = "0.1.0"
+description = "ReSpeaker Mic Array v2.0 Controller and Examples"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "click>=7.0",
+    "pyusb>=1.0.2",
+    "pyaudio>=0.2.14",
+]
+
+[tool.uv]
+package = false
