@@ -1,0 +1,542 @@
+index,display_name,chinese_name
+0,Speech,说话声
+1,Male speech,Male speech
+2,Female speech,Female speech
+3,Child speech,Child speech
+4,Conversation,交谈
+5,Narration,Narration
+6,Babbling,咿呀学语
+7,Speech synthesizer,语音合成
+8,Shout,大叫
+9,Bellow,吼叫
+10,Whoop,欢呼
+11,Yell,叫喊
+12,Children shouting,儿童尖叫
+13,Screaming,尖叫声
+14,Whispering,低语
+15,Laughter,笑声
+16,Baby laughter,婴儿笑声
+17,Giggle,咯咯笑
+18,Chuckle,Chuckle
+19,Sneeze,喷嚏
+20,Cough,咳嗽
+21,Throat clearing,Throat clearing
+22,Snoring,Snoring
+23,Sniff,吸鼻声
+24,Wheeze,喘息声
+25,Gurgling,咕噜水声
+26,Wheezing,Wheezing
+27,Hiccup,呃逆
+28,Burp,Burp
+29,Gasp,喘气
+30,Stomach rumble,肠鸣
+31,Crying,Crying
+32,Baby cry,Baby cry
+33,Whimper,呜咽(犬)
+34,Wail,Wail
+35,Sigh,叹息
+36,Singing,唱歌
+37,Choir,合唱
+38,Yodeling,约德尔
+39,Chant,圣歌/吟颂
+40,Choral music,Choral music
+41,Vocal music,Vocal music
+42,A capella,无伴奏合唱
+43,Humming,哼唱
+44,Groan,呻吟
+45,Grunt,咕哝
+46,Whistling,Whistling
+47,Breathing,Breathing
+48,Wheeze,喘息声
+49,Sniff,吸鼻声
+50,Hiccup,呃逆
+51,Burp,Burp
+52,Gasp,喘气
+53,Stomach rumble,肠鸣
+54,Crying,Crying
+55,Baby cry,Baby cry
+56,Whimper,呜咽(犬)
+57,Wail,Wail
+58,Sigh,叹息
+59,Singing,唱歌
+60,Choir,合唱
+61,Yodeling,约德尔
+62,Chant,圣歌/吟颂
+63,Choral music,Choral music
+64,Vocal music,Vocal music
+65,A capella,无伴奏合唱
+66,Humming,哼唱
+67,Groan,呻吟
+68,Grunt,咕哝
+69,Whistling,Whistling
+70,Breathing,Breathing
+71,Wheeze,喘息声
+72,Sniff,吸鼻声
+73,Animal,动物
+74,Domestic animals,Domestic animals
+75,Dog,狗
+76,Bark,犬吠
+77,Howl,狼嚎
+78,Growl,低吼
+79,Whimper (dog),Whimper (dog)
+80,Cat,猫
+81,Purr,呼噜声
+82,Meow,猫叫
+83,Hiss,Hiss
+84,Caterwaul,Caterwaul
+85,Cow,Cow
+86,Moo,Moo
+87,Pig,猪
+88,Oink,猪叫
+89,Squeal,Squeal
+90,Grunt,咕哝
+91,Goat,山羊
+92,Bleat,咩咩叫
+93,Sheep,绵羊
+94,Bleat,咩咩叫
+95,Horse,马
+96,Neigh,马鸣
+97,Snort,Snort
+98,Whinny,Whinny
+99,Nicker,Nicker
+100,Grunt,咕哝
+101,Choral music,Choral music
+102,Choir,合唱
+103,Chicken,Chicken
+104,Cluck,咯咯叫
+105,Crowing,Crowing
+106,Duck,鸭子
+107,Quack,嘎嘎(鸭)
+108,Turkey,火鸡
+109,Gobble,Gobble
+110,Goose,鹅
+111,Honk,Honk
+112,Wild animals,Wild animals
+113,Bird,鸟
+114,Bird vocalization,Bird vocalization
+115,Chirp,虫鸣
+116,Squawk,嘎嘎叫
+117,Pigeon,Pigeon
+118,Coo,Coo
+119,Crow,乌鸦叫
+120,Caw,鸦鸣
+121,Owl,猫头鹰
+122,Hoot,猫头鹰叫
+123,Canary,Canary
+124,Chirp,虫鸣
+125,Tweet,Tweet
+126,Crow,乌鸦叫
+127,Seagull,Seagull
+128,Chirp,虫鸣
+129,Squawk,嘎嘎叫
+130,Cough,咳嗽
+131,Lion,狮子
+132,Roar,咆哮/轰鸣声
+133,Tiger,老虎
+134,Roar,咆哮/轰鸣声
+135,Frog,青蛙
+136,Croak,Croak
+137,Snake,蛇
+138,Hiss,Hiss
+139,Insect,Insect
+140,Cricket,蟋蟀
+141,Chirp,虫鸣
+142,Mosquito,蚊子
+143,Buzz,Buzz
+144,Fly,Fly
+145,Buzz,Buzz
+146,Bee,Bee
+147,Buzz,Buzz
+148,Wasp,Wasp
+149,Buzz,Buzz
+150,Drum,鼓
+151,Sheep,绵羊
+152,Bleat,咩咩叫
+153,Bleat,咩咩叫
+154,Bleat,咩咩叫
+155,Cow,Cow
+156,Moo,Moo
+157,Goat,山羊
+158,Bleat,咩咩叫
+159,Pig,猪
+160,Oink,猪叫
+161,Squeal,Squeal
+162,Grunt,咕哝
+163,Horse,马
+164,Neigh,马鸣
+165,Snort,Snort
+166,Whinny,Whinny
+167,Nicker,Nicker
+168,Grunt,咕哝
+169,Stomach rumble,肠鸣
+170,Baby cry,Baby cry
+171,Wail,Wail
+172,Baby cry,Baby cry
+173,Wail,Wail
+174,Baby cry,Baby cry
+175,Wail,Wail
+176,Music,音乐
+177,Musical instrument,乐器
+178,Plucked string instrument,Plucked string instrument
+179,Guitar,吉他
+180,Electric guitar,电吉他
+181,Bass guitar,Bass guitar
+182,Acoustic guitar,木吉他
+183,Steel guitar,Steel guitar
+184,Banjo,班卓琴
+185,Mandolin,曼陀林
+186,Zither,Zither
+187,Harp,竖琴
+188,Lute,Lute
+189,Keyboard (musical),Keyboard (musical)
+190,Piano,钢琴
+191,Electric piano,Electric piano
+192,Organ,风琴
+193,Electronic organ,Electronic organ
+194,Hammond organ,Hammond organ
+195,Synthesizer,合成器
+196,Sampler,Sampler
+197,Accordion,手风琴
+198,Harpsichord,Harpsichord
+199,Percussion,Percussion
+200,Drum kit,架子鼓
+201,Drum,鼓
+202,Snare drum,小鼓
+203,Rimshot,Rimshot
+204,Bass drum,大鼓
+205,Timpani,Timpani
+206,Singing,唱歌
+207,Cymbal,镲
+208,Hi-hat,踏板镲
+209,Wood block,木鱼
+210,Tambourine,铃鼓
+211,Rattle (instrument),砂槌/摇响器
+212,Maraca,Maraca
+213,Gong,锣
+214,Tubular bells,Tubular bells
+215,Mallet percussion,Mallet percussion
+216,Marimba,Marimba
+217,Glockenspiel,Glockenspiel
+218,Vibraphone,Vibraphone
+219,Singing,唱歌
+220,Wind instrument,Wind instrument
+221,Flute,长笛
+222,Saxophone,萨克斯
+223,Clarinet,单簧管
+224,Oboe,双簧管
+225,Bassoon,巴松管
+226,Bagpipes,风笛
+227,Brass instrument,Brass instrument
+228,Trumpet,小号
+229,Trombone,长号
+230,Tuba,大号
+231,French horn,圆号
+232,Harmonica,口琴
+233,String instrument,String instrument
+234,Bowed string instrument,Bowed string instrument
+235,Violin,Violin
+236,Viola,Viola
+237,Cello,大提琴
+238,Double bass,Double bass
+239,Wind noises (not music),Wind noises (not music)
+240,Chicken,Chicken
+241,Didgeridoo,Didgeridoo
+242,Shofar,Shofar
+243,Theremin,Theremin
+244,Alp horn,Alp horn
+245,Singing bowl,Singing bowl
+246,Musical instrument,乐器
+247,Singing,唱歌
+248,Vocal music,Vocal music
+249,A capella,无伴奏合唱
+250,Child singing,童声演唱
+251,Synthetic singing,合成歌声
+252,Rapping,Rapping
+253,Humming,哼唱
+254,Beatboxing,Beatboxing
+255,Music,音乐
+256,Pop music,流行乐
+257,Rock music,摇滚乐
+258,Heavy metal,重金属
+259,Punk rock,Punk rock
+260,Grunge,Grunge
+261,Progressive rock,Progressive rock
+262,Alternative rock,Alternative rock
+263,Folk rock,Folk rock
+264,Psychedelic rock,Psychedelic rock
+265,Blues rock,Blues rock
+266,Hard rock,Hard rock
+267,Club music,Club music
+268,Electronic dance music,Electronic dance music
+269,House music,House music
+270,Techno,Techno
+271,Trance music,Trance music
+272,Ambient music,Ambient music
+273,Old-school hip hop,Old-school hip hop
+274,Country,Country
+275,Bluegrass,Bluegrass
+276,Funk,Funk
+277,Soul music,灵魂乐
+278,Rhythm and blues,Rhythm and blues
+279,Gospel music,Gospel music
+280,Jazz,爵士乐
+281,Disco,Disco
+282,Classical music,古典乐
+283,Opera,Opera
+284,Chamber music,Chamber music
+285,Symphony,Symphony
+286,Music for children,Music for children
+287,New-age music,新世纪音乐
+288,Vocal music,Vocal music
+289,A capella,无伴奏合唱
+290,Music of Africa,非洲音乐
+291,Afrobeat,Afrobeat
+292,Music of Asia,Music of Asia
+293,Music of Bollywood,宝莱坞音乐
+294,Music of Latin America,Music of Latin America
+295,Salsa music,Salsa music
+296,Reggae,雷鬼乐
+297,Ska,Ska
+298,Traditional music,Traditional music
+299,Folk music,民俗音乐
+300,Background music,背景音乐
+301,Theme music,Theme music
+302,Jingle,Jingle
+303,Soundtrack music,Soundtrack music
+304,Film video game music,Film video game music
+305,Circus music,Circus music
+306,Space music,Space music
+307,Electronic music,电子音乐
+308,Industrial music,Industrial music
+309,Dubstep,Dubstep
+310,Electro,Electro
+311,Techno,Techno
+312,Trance music,Trance music
+313,Ambient music,Ambient music
+314,New-age music,新世纪音乐
+315,Vocal music,Vocal music
+316,Music of Africa,非洲音乐
+317,Afrobeat,Afrobeat
+318,Music of Asia,Music of Asia
+319,Music of Bollywood,宝莱坞音乐
+320,Music of Latin America,Music of Latin America
+321,Salsa music,Salsa music
+322,Reggae,雷鬼乐
+323,Ska,Ska
+324,Traditional music,Traditional music
+325,Folk music,民俗音乐
+326,Wind instrument,Wind instrument
+327,Flute,长笛
+328,Saxophone,萨克斯
+329,Clarinet,单簧管
+330,Oboe,双簧管
+331,Bassoon,巴松管
+332,Bagpipes,风笛
+333,Brass instrument,Brass instrument
+334,Trumpet,小号
+335,Trombone,长号
+336,Tuba,大号
+337,French horn,圆号
+338,Harmonica,口琴
+339,String instrument,String instrument
+340,Bowed string instrument,Bowed string instrument
+341,Violin,Violin
+342,Viola,Viola
+343,Cello,大提琴
+344,Double bass,Double bass
+345,Wind noises (not music),Wind noises (not music)
+346,Chicken,Chicken
+347,Didgeridoo,Didgeridoo
+348,Shofar,Shofar
+349,Theremin,Theremin
+350,Alp horn,Alp horn
+351,Singing bowl,Singing bowl
+352,Musical instrument,乐器
+353,Singing,唱歌
+354,Vocal music,Vocal music
+355,A capella,无伴奏合唱
+356,Child singing,童声演唱
+357,Synthetic singing,合成歌声
+358,Rapping,Rapping
+359,Humming,哼唱
+360,Beatboxing,Beatboxing
+361,Music,音乐
+362,Pop music,流行乐
+363,Rock music,摇滚乐
+364,Heavy metal,重金属
+365,Punk rock,Punk rock
+366,Grunge,Grunge
+367,Progressive rock,Progressive rock
+368,Alternative rock,Alternative rock
+369,Folk rock,Folk rock
+370,Psychedelic rock,Psychedelic rock
+371,Blues rock,Blues rock
+372,Hard rock,Hard rock
+373,Club music,Club music
+374,Electronic dance music,Electronic dance music
+375,House music,House music
+376,Techno,Techno
+377,Trance music,Trance music
+378,Ambient music,Ambient music
+379,Old-school hip hop,Old-school hip hop
+380,Country,Country
+381,Bluegrass,Bluegrass
+382,Funk,Funk
+383,Soul music,灵魂乐
+384,Rhythm and blues,Rhythm and blues
+385,Gospel music,Gospel music
+386,Jazz,爵士乐
+387,Disco,Disco
+388,Classical music,古典乐
+389,Opera,Opera
+390,Chamber music,Chamber music
+391,Symphony,Symphony
+392,Music for children,Music for children
+393,New-age music,新世纪音乐
+394,Vocal music,Vocal music
+395,A capella,无伴奏合唱
+396,Music of Africa,非洲音乐
+397,Afrobeat,Afrobeat
+398,Music of Asia,Music of Asia
+399,Music of Bollywood,宝莱坞音乐
+400,Music of Latin America,Music of Latin America
+401,Salsa music,Salsa music
+402,Reggae,雷鬼乐
+403,Ska,Ska
+404,Traditional music,Traditional music
+405,Folk music,民俗音乐
+406,Background music,背景音乐
+407,Theme music,Theme music
+408,Jingle,Jingle
+409,Soundtrack music,Soundtrack music
+410,Film video game music,Film video game music
+411,Circus music,Circus music
+412,Space music,Space music
+413,Electronic music,电子音乐
+414,Industrial music,Industrial music
+415,Dubstep,Dubstep
+416,Electro,Electro
+417,Techno,Techno
+418,Trance music,Trance music
+419,Ambient music,Ambient music
+420,New-age music,新世纪音乐
+421,Vocal music,Vocal music
+422,Music of Africa,非洲音乐
+423,Afrobeat,Afrobeat
+424,Music of Asia,Music of Asia
+425,Music of Bollywood,宝莱坞音乐
+426,Music of Latin America,Music of Latin America
+427,Salsa music,Salsa music
+428,Reggae,雷鬼乐
+429,Ska,Ska
+430,Traditional music,Traditional music
+431,Folk music,民俗音乐
+432,Background music,背景音乐
+433,Theme music,Theme music
+434,Jingle,Jingle
+435,Soundtrack music,Soundtrack music
+436,Film video game music,Film video game music
+437,Circus music,Circus music
+438,Space music,Space music
+439,Electronic music,电子音乐
+440,Industrial music,Industrial music
+441,Dubstep,Dubstep
+442,Electro,Electro
+443,Techno,Techno
+444,Trance music,Trance music
+445,Ambient music,Ambient music
+446,New-age music,新世纪音乐
+447,Vocal music,Vocal music
+448,Music of Africa,非洲音乐
+449,Afrobeat,Afrobeat
+450,Music of Asia,Music of Asia
+451,Music of Bollywood,宝莱坞音乐
+452,Music of Latin America,Music of Latin America
+453,Salsa music,Salsa music
+454,Reggae,雷鬼乐
+455,Ska,Ska
+456,Traditional music,Traditional music
+457,Folk music,民俗音乐
+458,Background music,背景音乐
+459,Theme music,Theme music
+460,Jingle,Jingle
+461,Soundtrack music,Soundtrack music
+462,Film video game music,Film video game music
+463,Circus music,Circus music
+464,Space music,Space music
+465,Electronic music,电子音乐
+466,Industrial music,Industrial music
+467,Dubstep,Dubstep
+468,Electro,Electro
+469,Techno,Techno
+470,Trance music,Trance music
+471,Ambient music,Ambient music
+472,New-age music,新世纪音乐
+473,Vocal music,Vocal music
+474,Music of Africa,非洲音乐
+475,Afrobeat,Afrobeat
+476,Music of Asia,Music of Asia
+477,Music of Bollywood,宝莱坞音乐
+478,Music of Latin America,Music of Latin America
+479,Salsa music,Salsa music
+480,Reggae,雷鬼乐
+481,Ska,Ska
+482,Traditional music,Traditional music
+483,Folk music,民俗音乐
+484,Background music,背景音乐
+485,Theme music,Theme music
+486,Jingle,Jingle
+467,Soundtrack music,Soundtrack music
+468,Film video game music,Film video game music
+469,Circus music,Circus music
+470,Space music,Space music
+471,Electronic music,电子音乐
+472,Industrial music,Industrial music
+473,Dubstep,Dubstep
+474,Electro,Electro
+475,Techno,Techno
+476,Trance music,Trance music
+477,Ambient music,Ambient music
+478,New-age music,新世纪音乐
+479,Vocal music,Vocal music
+480,Music of Africa,非洲音乐
+481,Afrobeat,Afrobeat
+482,Music of Asia,Music of Asia
+483,Music of Bollywood,宝莱坞音乐
+484,Music of Latin America,Music of Latin America
+485,Salsa music,Salsa music
+486,Reggae,雷鬼乐
+487,Ska,Ska
+488,Traditional music,Traditional music
+489,Folk music,民俗音乐
+490,Background music,背景音乐
+491,Theme music,Theme music
+492,Jingle,Jingle
+493,Soundtrack music,Soundtrack music
+494,Film video game music,Film video game music
+495,Circus music,Circus music
+496,Conversation,交谈
+497,Speech,说话声
+498,Male speech,Male speech
+499,Female speech,Female speech
+500,Child speech,Child speech
+501,Conversation,交谈
+502,Narration,Narration
+503,Babbling,咿呀学语
+504,Speech synthesizer,语音合成
+505,Shout,大叫
+506,Bellow,吼叫
+507,Whoop,欢呼
+508,Yell,叫喊
+509,Children shouting,儿童尖叫
+510,Screaming,尖叫声
+511,Whispering,低语
+512,Laughter,笑声
+513,Baby laughter,婴儿笑声
+514,Giggle,咯咯笑
+515,Chuckle,Chuckle
+516,Sneeze,喷嚏
+517,Cough,咳嗽
+518,Throat clearing,Throat clearing
+519,Snoring,Snoring
+520,Sniff,吸鼻声
