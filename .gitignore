@@ -1,1 +1,15 @@
 .python-version
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 权重文件 (防止上传数百MB的权重)
+model/
+*.pth
+*.ckpt
+*.h5
+
+# 数据与日志
+*.log
+recordings/

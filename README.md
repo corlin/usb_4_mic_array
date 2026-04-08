@@ -68,6 +68,8 @@ Ensure dependencies are installed via `uv sync` first.
 - `VAD.py`: Read the Voice Activity Detection status.
 - `record.py`: Record multi-channel audio using `pyaudio` (update `RESPEAKER_INDEX` based on `get_index.py` output. Change `RESPEAKER_CHANNELS` depending on your flashed firmware).
 - `tracking_led.py`: A fun interactive acoustic tracking spotlight! It combines VAD and DOA to point the LED ring toward the speaker when voice is detected, and enters a breathing "think" state when quiet. Uses a customized warm amber palette and comfortable brightness.
+- **`sed_doa_panns.py` (New!):** High-performance realtime Sound Event Detection using the **PANNs (Cnn14)** model. Optimized for low latency (~40ms inference) on Apple Silicon CPUs and high accuracy for speech, music, and environmental sounds.
+- `sed_doa_htsat.py`: Dual-model verification system combining HTS-AT and PANNs for robust event detection (best for noise filtering).
 
 Run them using `uv run`:
 ```bash
@@ -76,6 +78,7 @@ uv run python DOA.py
 uv run python VAD.py
 uv run python record.py
 uv run python tracking_led.py
+uv run python sed_doa_panns.py
 ```
 
 ## Tuning
